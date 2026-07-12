@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# virtual environment
+.venv/
+venv/
+env/
+
+# environment variables / local secrets
+.env
+.env.*
+*.local
+/config/access_control.json
+
+# credentials / private keys
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+credentials*.json
+secrets*.json
+
+# logs
+*.log
+logs/
+
+# runtime data
+/data/
+/napcat/data/
+
+# local databases and backups
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.bak
+*.backup
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# cache
+.cache/
+.pytest_cache/
+.mypy_cache/

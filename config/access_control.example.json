@@ -1,0 +1,8 @@
+{
+  "allowed_users": [
+    123456789
+  ],
+  "allowed_groups": [
+    987654321
+  ]
+}
